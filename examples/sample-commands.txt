@@ -1,0 +1,7 @@
+python3 habits.py add "Read 20 minutes"
+python3 habits.py add "Morning walk"
+python3 habits.py check "Read 20 minutes"
+python3 habits.py check "Morning walk" --date 2026-12-14
+python3 habits.py list
+python3 habits.py stats
+python3 habits.py export --output habits.csv
